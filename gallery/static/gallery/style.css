@@ -1,0 +1,250 @@
+/* Цвета (всего 3):
+   основной - чёрный  #000000
+   фон      - белый   #FFFFFF
+   акцент   - золотой #F1C40F */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFFFFF;
+    color: #000000;
+    line-height: 1.5;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* ---------- Хедер ---------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #000000;
+    border-bottom: 4px solid #F1C40F;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+.menu a {
+    color: #FFFFFF;
+    margin: 0 15px;
+}
+
+.menu a:hover {
+    color: #F1C40F;
+}
+
+/* ---------- Кнопки ---------- */
+.button {
+    display: inline-block;
+    padding: 10px 24px;
+    background: #F1C40F;
+    color: #000000;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #000000;
+    color: #F1C40F;
+}
+
+.button.small {
+    padding: 6px 16px;
+    font-size: 14px;
+}
+
+/* ---------- Приветствие ---------- */
+.intro {
+    padding: 70px 20px;
+    text-align: center;
+    background: #000000;
+    color: #FFFFFF;
+}
+
+.intro h1 {
+    font-size: 44px;
+    margin-bottom: 15px;
+}
+
+.intro span {
+    color: #F1C40F;
+}
+
+/* ---------- Блоки ---------- */
+.block {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-bottom: 4px solid #F1C40F;
+    display: inline-block;
+}
+
+.style-title {
+    font-size: 24px;
+    margin: 30px 0 15px;
+}
+
+/* ---------- Фильтры ---------- */
+.filter {
+    display: inline-block;
+    padding: 8px 18px;
+    margin-right: 10px;
+    border: 2px solid #000000;
+    font-weight: bold;
+}
+
+.filter:hover {
+    background: #F1C40F;
+}
+
+/* ---------- Карточки ---------- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    border: 2px solid #000000;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card .info {
+    padding: 15px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+/* ---------- Виртуальный тур ---------- */
+.tour {
+    background: #000000;
+    color: #FFFFFF;
+}
+
+.tour h2 {
+    color: #FFFFFF;
+}
+
+.tour img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border: 4px solid #F1C40F;
+    margin-bottom: 20px;
+}
+
+/* ---------- Страница художника ---------- */
+.artist {
+    display: flex;
+    gap: 40px;
+}
+
+.artist img {
+    width: 350px;
+    height: 440px;
+    object-fit: cover;
+    border: 4px solid #000000;
+}
+
+.artist h3 {
+    margin-bottom: 10px;
+}
+
+/* ---------- Футер ---------- */
+.footer {
+    padding: 40px 40px 20px;
+    background: #000000;
+    color: #FFFFFF;
+    border-top: 4px solid #F1C40F;
+}
+
+.footer a {
+    color: #FFFFFF;
+}
+
+.footer a:hover {
+    color: #F1C40F;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer h4 {
+    color: #F1C40F;
+    margin-bottom: 10px;
+}
+
+.sponsor {
+    display: inline-block;
+    border: 1px solid #FFFFFF;
+    padding: 6px 12px;
+    margin: 0 8px 8px 0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.copyright {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ---------- Для телефонов ---------- */
+@media (max-width: 800px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .artist,
+    .footer-columns {
+        flex-direction: column;
+    }
+    .artist img {
+        width: 100%;
+    }
+}

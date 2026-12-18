@@ -1,0 +1,143 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ArtVortex — онлайн-галерея</title>
+    <link rel="stylesheet" href="{% static 'gallery/style.css' %}">
+</head>
+<body>
+
+    <header class="header">
+        <a href="{% url 'index' %}" class="logo">
+            <svg width="34" height="34" viewBox="0 0 40 40">
+                <circle cx="20" cy="20" r="17" fill="none" stroke="#F1C40F" stroke-width="3"/>
+                <circle cx="20" cy="20" r="9" fill="none" stroke="#F1C40F" stroke-width="3"/>
+                <circle cx="20" cy="20" r="2" fill="#F1C40F"/>
+            </svg>
+            ArtVortex
+        </a>
+
+        <nav class="menu">
+            <a href="{% url 'index' %}#collections">Коллекции</a>
+            <a href="{% url 'artist' %}">Художники</a>
+            <a href="{% url 'index' %}#tour">Выставки</a>
+        </nav>
+
+        <a href="#" class="button">Купить</a>
+    </header>
+
+    <!-- Приветствие -->
+    <section class="intro">
+        <h1>Искусство <span>для вашего дома</span></h1>
+        <p>Картины и скульптуры современных авторов с доставкой по всей России.</p>
+    </section>
+
+    <!-- Коллекции с фильтрами по стилю -->
+    <section class="block" id="collections">
+        <h2>Коллекции</h2>
+
+        <div class="filters">
+            <a href="#collections" class="filter">Все</a>
+            <a href="#impr" class="filter">Импрессионизм</a>
+            <a href="#modern" class="filter">Современное</a>
+        </div>
+
+        <h3 class="style-title" id="impr">Импрессионизм</h3>
+        <div class="grid">
+                <div class="card">
+                    <img src="{% static 'gallery/img/art1.jpg' %}" alt="Утренний туман">
+                    <div class="info">
+                        <h3>Утренний туман</h3>
+                        <p>Лея Маркес, масло</p>
+                        <p class="price">48 000 ₽</p>
+                        <a href="#" class="button small">Купить</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="{% static 'gallery/img/art2.jpg' %}" alt="Сад в июле">
+                    <div class="info">
+                        <h3>Сад в июле</h3>
+                        <p>Лея Маркес, масло</p>
+                        <p class="price">52 000 ₽</p>
+                        <a href="#" class="button small">Купить</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="{% static 'gallery/img/art3.jpg' %}" alt="Закат над рекой">
+                    <div class="info">
+                        <h3>Закат над рекой</h3>
+                        <p>Лея Маркес, масло</p>
+                        <p class="price">61 000 ₽</p>
+                        <a href="#" class="button small">Купить</a>
+                    </div>
+                </div>
+        </div>
+
+        <h3 class="style-title" id="modern">Современное</h3>
+        <div class="grid">
+                <div class="card">
+                    <img src="{% static 'gallery/img/art4.jpg' %}" alt="Геометрия тишины">
+                    <div class="info">
+                        <h3>Геометрия тишины</h3>
+                        <p>Тимур Исаев, акрил</p>
+                        <p class="price">39 000 ₽</p>
+                        <a href="#" class="button small">Купить</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="{% static 'gallery/img/art5.jpg' %}" alt="Пульс города">
+                    <div class="info">
+                        <h3>Пульс города</h3>
+                        <p>Тимур Исаев, акрил</p>
+                        <p class="price">44 000 ₽</p>
+                        <a href="#" class="button small">Купить</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="{% static 'gallery/img/art6.jpg' %}" alt="Равновесие">
+                    <div class="info">
+                        <h3>Равновесие</h3>
+                        <p>Ирина Воронцова, скульптура</p>
+                        <p class="price">95 000 ₽</p>
+                        <a href="#" class="button small">Купить</a>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Виртуальный тур -->
+    <section class="tour" id="tour">
+        <div class="block">
+            <h2>Виртуальный тур по 3D-галерее</h2>
+            <img src="{% static 'gallery/img/hero.jpg' %}" alt="Зал галереи">
+            <p>Пройдитесь по залам ArtVortex, не выходя из дома: рассмотрите картины и скульптуры так, как будто вы в музее.</p>
+            <a href="#" class="button">Начать тур</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-columns">
+            <div>
+                <h4>Контакты</h4>
+                <p>г. Москва, ул. Художников, 12</p>
+                <p>Тел.: +7 (495) 123-45-67</p>
+                <p>E-mail: info@artvortex.ru</p>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <p><a href="#">Условия доставки</a></p>
+                <p><a href="#">Условия возврата</a></p>
+            </div>
+            <div>
+                <h4>Спонсоры</h4>
+                <span class="sponsor">ARTBANK</span>
+                <span class="sponsor">MUSEO</span>
+                <span class="sponsor">LUMINA</span>
+            </div>
+        </div>
+        <p class="copyright">© 2026 ArtVortex. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
